@@ -1,14 +1,17 @@
-How to configure "SataPortMap" variable?
+How to add a cmdline/synoinfo entry?
 
-Please follow the steps below:
+Go to main menu and select the desired option:
 
-![image](https://user-images.githubusercontent.com/11461290/184919976-60e8704f-2cef-4e79-b73e-f3b210e662eb.png)
+![image](https://user-images.githubusercontent.com/11461290/203073522-f23315bc-59b6-4591-810d-0a156578f4fb.png)
 
-![image](https://user-images.githubusercontent.com/11461290/184920048-cf71343f-cb41-40cd-8156-4f82858fca73.png)
+Choose the first option, ex:
 
-![image](https://user-images.githubusercontent.com/11461290/184920130-b110bda0-30a8-4291-a048-fef290befd95.png)
+![image](https://user-images.githubusercontent.com/11461290/203073906-c50a8101-46ea-4e7b-b987-e08aaece2245.png)
 
-![image](https://user-images.githubusercontent.com/11461290/184920204-b5be5fa2-4a3a-4ad5-a722-5f5a65e8984e.png)
+Type the name of variable, ex:
 
-Reference about this variable:
-https://xpenology.com/forum/topic/35937-configuring-sataportmap/#comment-172654
+![image](https://user-images.githubusercontent.com/11461290/203074111-90f48beb-396e-424b-9696-210f76cb7a6d.png)
+
+Type the value of variable, ex:
+
+![image](https://user-images.githubusercontent.com/11461290/203074410-0cd29568-62f4-4d9a-ac07-c94d50cb54f6.png)
