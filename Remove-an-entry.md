@@ -8,4 +8,4 @@ choose the entry(ies) to delete pressing the <SPACE BAR>, ex:
 
 ![image](https://user-images.githubusercontent.com/11461290/203072689-2ad64ec2-5291-4a41-96c5-222fca1e766c.png)
 
-Confirm selecting <OK>
+Confirm selecting `<OK>`
