@@ -22,7 +22,7 @@ To delete an addon, select one or more addon pressing <SPACE BAR> to select (an 
 
 ![image](https://user-images.githubusercontent.com/11461290/203085192-3c1f4a41-78c9-4239-a28d-2bd77def25f9.png)
 
-Confirm choosing <OK>
+Confirm choosing `<OK>`
 
 The option "Show user addons" will show all addon to install. The option "Show all available addons" will show all availabe addons to install. Some addons only works for specify DSM model(s).
 
