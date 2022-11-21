@@ -1,4 +1,4 @@
-How to add/remove a addon?
+**How to manage addons?**
 
 First of all, is necessary **select a DSM model before**: [Choose a DSM model](https://github.com/fbelavenuto/arpl/wiki/Choose-a-DSM-model)
 
