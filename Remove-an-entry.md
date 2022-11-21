@@ -1,4 +1,4 @@
-How to remove a cmdline or synoinfo entry?
+**How to remove a cmdline/synoinfo entry(ies)?**
 
 Go to cmdline menu or Synoinfo menu, choose the option "Delete cmdline item(s)" or "Delete synoinfo item(s)", ex:
 
