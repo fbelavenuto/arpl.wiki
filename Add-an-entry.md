@@ -1,4 +1,4 @@
-How to add a cmdline/synoinfo entry?
+**How to add a cmdline/synoinfo entry?**
 
 Go to main menu and select the desired option:
 
