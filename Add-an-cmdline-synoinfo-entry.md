@@ -1,5 +1,7 @@
 **How to add a cmdline/synoinfo entry?**
 
+First of all, is necessary **select a DSM model and build number before**.
+
 Go to main menu and select the desired option:
 
 ![image](https://user-images.githubusercontent.com/11461290/203073522-f23315bc-59b6-4591-810d-0a156578f4fb.png)
