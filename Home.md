@@ -9,3 +9,4 @@ FAQ:
 - [How to add a cmdline/synoinfo entry?](https://github.com/fbelavenuto/arpl/wiki/Add-an-cmdline-synoinfo-entry)
 - [How to remove a cmdline/synoinfo entry(ies)?](https://github.com/fbelavenuto/arpl/wiki/Remove-an-entry)
 - [How to define a custom MAC?](https://github.com/fbelavenuto/arpl/wiki/Define-a-custom-MAC)
+- [How to update ARPL](https://github.com/fbelavenuto/arpl/wiki/Update-ARPL)
